@@ -1,0 +1,25 @@
+{
+  "name": "@treegram/tools-draw-vector",
+  "version": "0.1.22",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "publishConfig": {
+    "registry": "https://pkgs.dev.azure.com/Treegram-NuGet/Treegram/_packaging/Treegram_Feed_NPM/npm/registry/"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@thatopen/components": "^3.4.6",
+    "@thatopen/components-front": "^3.4.3",
+    "@treegram/viewer-core": "^0.1.0"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Debug Viewer (Vite)",
+      "url": "http://localhost:5174",
+      "webRoot": "${workspaceFolder}/packages/examples/basic-viewer/src"
+    }
+  ]
+}

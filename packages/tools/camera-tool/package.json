@@ -1,0 +1,15 @@
+{
+  "name": "@treegram/tools-camera",
+  "version": "0.1.10",
+  "type": "module",
+  "main": "dist/CameraTool.js",
+  "types": "dist/CameraTool.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@thatopen/components": "^3.4.6",
+    "@thatopen/components-front": "^3.4.3",
+    "@treegram/viewer-core": "^0.1.12"
+  }
+}

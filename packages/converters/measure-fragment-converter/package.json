@@ -1,0 +1,31 @@
+{
+  "name": "@treegram/converters-measure-fragment",
+  "version": "0.1.29",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "publishConfig": {
+    "registry": "https://pkgs.dev.azure.com/Treegram-NuGet/Treegram/_packaging/Treegram_Feed_NPM/npm/registry/"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@treegram/viewer-core": "^0.1.1",
+    "@thatopen/components": "^3.4.6",
+    "@thatopen/components-front": "^3.4.3",
+    "@thatopen/fragments": "^3.4.5",
+    "@types/pako": "^2.0.4",
+    "flatbuffers": "^25.9.23",
+    "gl-matrix": "^3.4.4",
+    "pako": "^2.1.0",
+    "three": "^0.184.0"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  }
+}

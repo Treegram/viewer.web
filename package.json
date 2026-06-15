@@ -1,0 +1,38 @@
+{
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "packages/loaders/*",
+    "packages/tools/*",
+    "packages/converters/*",
+    "packages/examples/*",
+    "packages/viewer-core/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces run build",
+    "dev": "yarn workspace @treegram/example-basic-viewer dev"
+  },
+  "dependencies": {
+    "@thatopen/components": "^3.4.6",
+    "@thatopen/components-front": "^3.4.3",
+    "@thatopen/fragments": "^3.4.5",
+    "three": "^0.184.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "web-ifc": "^0.0.77",    
+    "flatbuffers": "^25.9.23",
+    "gl-matrix": "^3.4.4",
+    "pako": "^2.1.0",
+    "camera-controls": "^3.1.2",
+    "earcut": "^3.0.2"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2",
+    "@types/three": "^0.184.1",
+    "@types/pako": "^2.0.4",
+    "@types/earcut": "^3.0.0"
+  },
+  "resolutions": {
+    "flatbuffers": "^25.9.23"
+  }
+}

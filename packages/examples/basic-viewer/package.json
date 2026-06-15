@@ -1,0 +1,38 @@
+{
+  "name": "@treegram/example-basic-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build-viewer-code": "yarn workspace @treegram/viewer-core build",
+
+    "build-converters-measure-fragment": "yarn workspace @treegram/converters-measure-fragment build",
+    
+    "build-ifc-loader": "yarn workspace @treegram/loaders-ifc build",
+    "build-3drtgm-loader": "yarn workspace @treegram/loaders-3drtgm build",
+    "build-3dtgm-loader": "yarn workspace @treegram/loaders-3dtgm build",
+    "build-fragment-loader": "yarn workspace @treegram/loaders-fragment build",
+    "build-pdf-loader": "yarn workspace @treegram/loaders-pdf build",
+    "build-img-loader": "yarn workspace @treegram/loaders-img build",
+    
+    "build-draw-polygon-tool": "yarn workspace @treegram/tools-draw-polygon build",
+    "build-draw-vector-tool": "yarn workspace @treegram/tools-draw-vector build",
+    "build-camera-tool": "yarn workspace @treegram/tools-camera build",
+    "build-save-tool": "yarn workspace @treegram/tools-save build",
+
+    "build": "yarn build-viewer-code && yarn build-converters-measure-fragment && yarn build-ifc-loader && yarn build-3drtgm-loader && yarn build-3dtgm-loader && yarn build-fragment-loader && yarn build-pdf-loader && yarn build-img-loader && yarn build-draw-polygon-tool && yarn build-draw-vector-tool && yarn build-camera-tool && yarn build-save-tool && vite build",
+    "dev": "yarn vite",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "pdfjs-dist": "^5.4.624"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.16",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.0",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
