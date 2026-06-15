@@ -1,1 +1,1 @@
-"# viewer.web" 
+A web viewer based on ThantOpen components (@thatopen/components, @thatopen/components-front, @thatopen/fragments)
